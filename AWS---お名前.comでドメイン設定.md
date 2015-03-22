@@ -13,8 +13,7 @@ AWS EC2インスタンス Elastic IP
 
 1. AWSでEC2インスタンスをlaunchする(ここはググって下さい)
 2. AWSでElasticIPを取得する
-
-> EC2DashBoard→
+  * EC2DashBoard→
 
 3. 2のElasticIPの設定で、1のEC2インスタンスと紐付ける
 4. 
