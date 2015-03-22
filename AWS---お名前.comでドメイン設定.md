@@ -3,3 +3,13 @@
 AWS EC2インスタンス Global IP  
 　　　　　　　　　　　　↕  
 AWS EC2インスタンス Elastic IP
+　　　　　　　　　　　　↕  
+お名前.com　　　　　DNSレコード設定
+　　　　　　　　　　　　↕  
+お名前.com　　　　　取得したドメイン
+
+
+## 手順
+
+1. AWSでEC2インスタンスをlaunchする(ここはググって下さい)
+2. 
