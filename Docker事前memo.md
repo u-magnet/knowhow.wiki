@@ -2,7 +2,7 @@
 
 ### やること
 * Dockerを使って開発環境、本番環境を簡単に構築  
-* Rails、DB(PostgreSQL)、Web/APサーバを自動インストール
+* Rails、DB(PostgreSQL)、Web/APサーバ、cordovaを自動インストール
 
 ### OS
 基本的にLinuxであればOKだが2014年以降はDockerに特化した軽量OSが登場。代表的なものは以下の３つ。
