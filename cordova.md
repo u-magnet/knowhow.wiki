@@ -131,4 +131,5 @@ $ brew install ant
 ## emulate
 > 
 $ cordova emulate android  
+
 動いた！
