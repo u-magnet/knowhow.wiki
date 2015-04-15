@@ -122,4 +122,13 @@ Error: /Users/nakamura/work/cordova/test/platforms/android/cordova/build: Comman
     at maybeClose (child_process.js:766:16)
     at Process.ChildProcess._handle.onexit (child_process.js:833:5)
 
-また失敗。
+失敗。
+> 
+$ brew install ant  
+
+再度buildコマンドを叩いたら成功
+
+## emulate
+> 
+$ cordova emulate android  
+動いた！
