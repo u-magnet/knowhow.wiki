@@ -53,7 +53,7 @@ Download complete
 ## project settings
 
 > 
-~~$ cordova platform add ios  
+$ cordova platform add ios  
 npm http GET https://registry.npmjs.org/cordova-ios/3.8.0  
 TypeError: Request path contains unescaped characters.  
     at new ClientRequest (_http_client.js:73:11)  
@@ -66,4 +66,20 @@ TypeError: Request path contains unescaped characters.
     at Object.exports.request (https.js:136:15)  
     at Request.start (/usr/local/lib/node_modules/cordova/node_modules/cordova-lib/node_modules/npm/node_modules/request/index.js:594:30)  
     at Request.end (/usr/local/lib/node_modules/cordova/node_modules/cordova-lib/node_modules/npm/node_modules/request/index.js:1186:28)  
-~~
+
+失敗。node.jsをダウングレードしたらうまく行った。
+
+> 
+$ cordova platform add android  
+npm http GET https://registry.npmjs.org/cordova-android/3.7.1  
+npm http 200 https://registry.npmjs.org/cordova-android/3.7.1  
+npm http GET https://registry.npmjs.org/cordova-android/-/cordova-android-3.7.1.tgz  
+npm http 200 https://registry.npmjs.org/cordova-android/-/cordova-android-3.7.1.tgz  
+Adding android project...  
+Creating Cordova project for the Android platform:  
+	Path: platforms/android  
+	Package: com.nakaso.test  
+	Name: TestApp  
+	Android target: android-21  
+Copying template files...  
+Project successfully created.  
