@@ -70,6 +70,13 @@ TypeError: Request path contains unescaped characters.
 失敗。node.jsをダウングレードしたらうまく行った。
 
 > 
+$ cordova platform add ios  
+npm http GET https://registry.npmjs.org/cordova-ios/3.8.0  
+npm http 200 https://registry.npmjs.org/cordova-ios/3.8.0  
+npm http GET https://registry.npmjs.org/cordova-ios/-/cordova-ios-3.8.0.tgz  
+npm http 200 https://registry.npmjs.org/cordova-ios/-/cordova-ios-3.8.0.tgz  
+Adding ios project...  
+iOS project created with cordova-ios@3.8.0  
 $ cordova platform add android  
 npm http GET https://registry.npmjs.org/cordova-android/3.7.1  
 npm http 200 https://registry.npmjs.org/cordova-android/3.7.1  
