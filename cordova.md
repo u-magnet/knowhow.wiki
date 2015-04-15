@@ -19,10 +19,16 @@ $ brew link --overwrite node010
 
 ※ 何故か書き込み権限を失ってたからインストールの前にsudo chown -R nakamura /usr/local/してる
 
-### install git client
+#### install git client
 入ってたから省略
 
-### install cordova
+#### install android sdk  
+入ってたから省略  
+
+#### install ios sdk  
+入ってたから省略  
+
+#### install cordova
 環境によってはPROXY設定。設定の仕方は$ npm help configで見れる。  
 
 > 
