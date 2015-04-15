@@ -1,7 +1,7 @@
 # cordova環境構築@mac
 
 ## 参考
-[official](http://cordova.apache.org/docs/en/4.0.0//guide_cli_index.md.html#The%20Command-Line%20Interface)  
+[Apache Cordova official](http://cordova.apache.org/docs/en/4.0.0//guide_cli_index.md.html#The%20Command-Line%20Interface)  
 
 ## install
 
@@ -50,8 +50,7 @@ Creating a new cordova project with name "TestApp" and id "com.nakaso.test" at l
 Downloading cordova library for www...  
 Download complete  
 
-## project settings
-
+## platform settings
 > 
 $ cordova platform add ios  
 npm http GET https://registry.npmjs.org/cordova-ios/3.8.0  
@@ -90,3 +89,37 @@ Creating Cordova project for the Android platform:
 	Android target: android-21  
 Copying template files...  
 Project successfully created.  
+$ cordova platform ls  
+Installed platforms: android 3.7.1, ios 3.8.0  
+
+OK
+ちなみに削除はこんな感じらしい
+> 
+$ cordova platform rm android
+
+## build
+
+> 
+$ cordova build
+Running command: /Users/nakamura/work/cordova/test/platforms/android/cordova/build 
+
+/Users/nakamura/work/cordova/test/platforms/android/cordova/node_modules/q/q.js:126
+                    throw e;
+                          ^
+Error: Failed to run "ant -version", make sure you have ant installed and added to your PATH.
+    at /Users/nakamura/work/cordova/test/platforms/android/cordova/lib/check_reqs.js:43:27
+    at ChildProcess.exithandler (child_process.js:662:7)
+    at ChildProcess.emit (events.js:98:17)
+    at maybeClose (child_process.js:766:16)
+    at Socket.<anonymous> (child_process.js:979:11)
+    at Socket.emit (events.js:95:17)
+    at Pipe.close (net.js:466:12)
+ERROR building one of the platforms: Error: /Users/nakamura/work/cordova/test/platforms/android/cordova/build: Command failed with exit code 8
+You may not have the required environment or OS to build this project
+Error: /Users/nakamura/work/cordova/test/platforms/android/cordova/build: Command failed with exit code 8
+    at ChildProcess.whenDone (/usr/local/lib/node_modules/cordova/node_modules/cordova-lib/src/cordova/superspawn.js:131:23)
+    at ChildProcess.emit (events.js:98:17)
+    at maybeClose (child_process.js:766:16)
+    at Process.ChildProcess._handle.onexit (child_process.js:833:5)
+
+また失敗。
