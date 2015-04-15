@@ -1,10 +1,23 @@
+# cordova環境構築@mac
+
 ## 参考
 [official](http://cordova.apache.org/docs/en/4.0.0//guide_cli_index.md.html#The%20Command-Line%20Interface)  
 
 ## install
 
 #### install node.js
-[公式ページ](https://nodejs.org/)で最新版をダウンロード。1クリックインストーラーだから簡単。
+~~[公式ページ](https://nodejs.org/)で最新版をダウンロード。1クリックインストーラーだから簡単。~~  
+cordovaがnode.js最新版に対応してないみたいだから入れなおす。  
+  
+$ brew versons nodeの代わりに下のコマンドを使ってsearch=>インストール  
+> 
+$ sudo brew tap homebrew/versions  
+$ brew search node  
+leafnode  node	    node010   node04	node06	  node08    nodebrew  nodenv  
+$ brew install node010  
+$ brew link --overwrite node010  
+
+※ 何故か書き込み権限を失ってたからインストールの前にsudo chown -R nakamura /usr/local/してる
 
 ### install git client
 入ってたから省略
@@ -25,5 +38,32 @@ cordova@4.3.0 /usr/local/lib/node_modules/cordova
 ├── nopt@3.0.1 (abbrev@1.0.5)  
 └── cordova-lib@4.3.0 (valid-identifier@0.0.1, osenv@0.1.0, properties-parser@0.2.3, bplist-parser@0.0.6, mime@1.2.11, semver@2.0.11, unorm@1.3.3, shelljs@0.3.0, rc@0.5.2, dep-graph@1.1.0, through2@0.6.3, npmconf@0.1.16, xcode@0.6.7, d8@0.4.4, elementtree@0.1.5, tar@1.0.2, glob@4.0.6, init-package-json@1.4.0, request@2.47.0, plist@1.1.0, cordova-js@3.8.0, npm@1.3.4)
 
-WARN出てるけど大丈夫なのか、、。
+WARN出てるけど大丈夫なのか、、。  
+→大丈夫じゃなさそうだから入れなおした。
 
+
+## create project
+
+> 
+$ cordova create test com.nakaso.test TestApp
+Creating a new cordova project with name "TestApp" and id "com.nakaso.test" at location "/Users/nakamura/work/cordova/test"  
+Downloading cordova library for www...  
+Download complete  
+
+## project settings
+
+> 
+~~$ cordova platform add ios  
+npm http GET https://registry.npmjs.org/cordova-ios/3.8.0  
+TypeError: Request path contains unescaped characters.  
+    at new ClientRequest (_http_client.js:73:11)  
+    at TunnelingAgent.exports.request (http.js:49:10)  
+    at TunnelingAgent.createSocket (/usr/local/lib/node_modules/cordova/node_modules/cordova-lib/node_modules/npm/node_modules/request/node_modules/tunnel-agent/index.js:117:25)  
+    at TunnelingAgent.createSecureSocket [as createSocket] (/usr/local/lib/node_modules/cordova/node_modules/cordova-lib/node_modules/npm/node_modules/request/node_modules/tunnel-agent/index.js:184:41)  
+    at TunnelingAgent.addRequest (/usr/local/lib/node_modules/cordova/node_modules/cordova-lib/node_modules/npm/node_modules/request/node_modules/tunnel-agent/index.js:80:8)  
+    at new ClientRequest (_http_client.js:154:16)  
+    at Object.exports.request (http.js:49:10)  
+    at Object.exports.request (https.js:136:15)  
+    at Request.start (/usr/local/lib/node_modules/cordova/node_modules/cordova-lib/node_modules/npm/node_modules/request/index.js:594:30)  
+    at Request.end (/usr/local/lib/node_modules/cordova/node_modules/cordova-lib/node_modules/npm/node_modules/request/index.js:1186:28)  
+~~
